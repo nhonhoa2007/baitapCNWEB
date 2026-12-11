@@ -1,0 +1,57 @@
+body {
+  padding: 40px;
+  font: 15px "Times New Roman", Times, serif;
+  color: #111;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.container table {
+  margin: 18px auto 0;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.container th,
+.container td {
+  padding: 5px 10px;
+  text-align: left;
+}
+
+.container th {
+  text-align: center;
+  font-weight: bold;
+}
+
+a {
+  color: #0074D9;
+}
+
+.form-container {
+  max-width: 480px;
+  margin: 20px auto;
+}
+
+.form-container .field {
+  margin-bottom: 14px;
+}
+
+.form-container label {
+  display: inline-block;
+  width: 90px;
+}
+
+.form-container input[type="text"],
+.form-container input[type="number"] {
+  padding: 4px 6px;
+  width: 240px;
+}
+
+.form-container button {
+  padding: 5px 12px;
+  cursor: pointer;
+}
